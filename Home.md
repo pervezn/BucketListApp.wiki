@@ -72,6 +72,9 @@ View 1: Home
 View 2: Bucket List
 View 3: Map
 
+CollectionViewCell -  the Cells on the home page
+AddCollectionViewCell - the cell that adds more categories of lists
+
 
 * View Controllers
   * [list all view controllers you will need]
