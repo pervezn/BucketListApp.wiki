@@ -126,18 +126,23 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 Monday: Create Some kind of collection view of your list, Table view of the list items as well (Screen 1 + 2)
-	Hour 1+2 = setting up collection view and the “add” button
+	Hour 1 +2  = setting up collection view and the “add” button
 	Hour 3 + 4 = setting the table view for the next page
 	Hour 5 = any other details
-Tuesday - Friday : Create a map view that displays the basic version of the list (pins)
-	Tuesday - Figure out/download the API for the map
+Tuesday: Screen 1 + 2 Continued
+        Hour 1-3 = Worked on UI
+        Hour 4 = Fix the addNewTabelViewCell in the table view
+        Hour 5 = attach segues and navigation controll items
+         
+Wednesday - Friday : Create a map view that displays the basic version of the list (pins)
+	Wednesday - Figure out/download the API for the map
 		Hour 1 = research location APIs and their documentation
 		Hour 2 = Make a plan on how to implement the API
 		Hour 3-5 = download/start implementing the API
-	Wednesday - implement API, get address-finding capabilities
+	Thursday - implement API, get address-finding capabilities
 		Hours 1-3 = Get info from API and implement into the code
 		Hours 4 + 5 = research and download the trip Advisor API
-	Thursday - Drop pins implement trip advisor API
+	Friday - Drop pins implement trip advisor API
 		Hour 1  = Add the pins + blurbs
 		Hour 2-4 = implement API
 		Hour 5 = tie up loose ends
