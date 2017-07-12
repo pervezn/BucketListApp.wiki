@@ -138,6 +138,13 @@ Wednesday - Friday : Create a map view that displays the basic version of the li
 	Wednesday - Figure out/download the API for the map
 		Hour 1 = research location APIs and their documentation
 		Hour 2 = Make a plan on how to implement the API
+
+App Functionalities
+- able to look up places (with autocomplete)
+- drop annotations
+- 
+
+
 		Hour 3-5 = download/start implementing the API
 	Thursday - implement API, get address-finding capabilities
 		Hours 1-3 = Get info from API and implement into the code
@@ -178,3 +185,8 @@ Final edits and stuuuuff
 - Check off places on your list
 - Add/ delete to the list
     - Add = put in an address
+
+Links Used:
+How to use the MapView Kit: 
+- https://www.raywenderlich.com/90971/introduction-mapkit-swift-tutorial
+- https://developer.apple.com/documentation/mapkit/mkmapview
