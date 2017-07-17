@@ -126,18 +126,18 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 Monday: Create Some kind of collection view of your list, Table view of the list items as well (Screen 1 + 2)
-	Hour 1 +2  = setting up collection view and the “add” button
-	Hour 3 + 4 = setting the table view for the next page
-	Hour 5 = any other details
+	~~task completion~~ Hour 1 +2  = setting up collection view and the “add” button
+	~~task completion~~Hour 3 + 4 = setting the table view for the next page
+	~~task completion~~Hour 5 = any other details
 Tuesday: Screen 1 + 2 Continued
-        Hour 1-3 = Worked on UI
-        Hour 4 = Fix the addNewTabelViewCell in the table view
-        Hour 5 = attach segues and navigation controll items
+        ~~task completion~~ Hour 1-3 = Worked on UI
+        ~~task completion~~ Hour 4 = Fix the addNewTabelViewCell in the table view
+        ~~task completion~~ Hour 5 = attach segues and navigation controll items
          
 Wednesday - Friday : Create a map view that displays the basic version of the list (pins)
 	Wednesday - Figure out/download the API for the map
-		Hour 1 = research location APIs and their documentation
-		Hour 2 = Make a plan on how to implement the API
+		~~task completion~~ Hour 1 = research location APIs and their documentation
+		~~task completion~~ Hour 2 = Make a plan on how to implement the API
 
 App Functionalities
 - able to look up places (with autocomplete)
@@ -145,9 +145,9 @@ App Functionalities
 - 
 
 
-		Hour 3-5 = download/start implementing the API
+		~~task completion~~ Hour 3-5 = download/start implementing the API
 	Thursday - implement API, get address-finding capabilities
-		Hours 1-3 = Get info from API and implement into the code
+		~~task completion~~ Hours 1-3 = Get info from API and implement into the code
 		Hours 4 + 5 = research and download the trip Advisor API
 	Friday - Drop pins implement trip advisor API
 		Hour 1  = Add the pins + blurbs
@@ -176,8 +176,8 @@ Wednesday - Finish the application of the search bar
   Hour 1 - 5: finish implementing search bar
 
 Thursday - Add Annotations and look at trip advisor API
-  Hour 1: Add annotations
-  Hour 2-5: work on API
+  Hour 1: Add annotations/pins
+  Hour 2-5: work on trip advisor API
 
 Friday - 
   Hour 1 - 5: work on parsing and and implementing trip advisor API
