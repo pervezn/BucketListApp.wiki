@@ -165,29 +165,34 @@ Make sure everything from last week is working
 Monday - Set up Login stuff with Firebase
   ~~Hour 1 -5: Set up login in page, make so that users stay logged in.~~
 
-Tuesday - Finish deleting categories, finish save feature
+Tuesday - Sending data from the categories to Firebase
+  ~~Hour 1-5: Made CategoryService class, category model, and implemented the functions into the newCategoryTableViewController. I also fixed the collectionView Cell to span the add button even if there are no category names in the array.~~ 
+----Basically, the save and cancel undwind segues are all connected, but it seems as though the identifiers are not working. I'm pressing the save and cancel buttons and the segues are unwinding; however, there is not indication (via print statements) that the segues are being accessed.
+
+Wednesday - Finish deleting categories, finish save feature
   Hour 1 + 2 + 3: Fix the delegate issue with saving and figure out how to save to firebase.
   Hour 4 + 5: Finish deleting categories and figure out how to delete from firebase.
 
-Wednesday  - Finish checking off feature, start application of the search bar
+Thursday  - Finish checking off feature, start application of the search bar
   Hour 1 + 2: Checking off feature
   Hour 3: implement search bar
   Hour 4: parse given information
   Hour 5: do something with that information
 
-Thursday - Finish the application of the search bar
+Friday - Finish the application of the search bar
   Hour 1 - 5: finish implementing search bar
 
-Friday - Add Annotations and look at trip advisor API
-  Hour 1: Add annotations/pins
-  Hour 2-5: work on trip advisor API
 
 
 
 #### Week 4
 * [goals for the week, should be finishing all core features] 
 
-Monday - 
+Monday - Add Annotations and look at trip advisor API
+  Hour 1: Add annotations/pins
+  Hour 2-5: work on trip advisor API
+
+Tuesday - 
   Hour 1 - 5: work on parsing and and implementing trip advisor API
 
 
