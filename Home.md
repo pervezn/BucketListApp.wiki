@@ -167,41 +167,55 @@ Monday - Set up Login stuff with Firebase
 
 Tuesday - Sending data from the categories to Firebase
   ~~Hour 1-5: Made CategoryService class, category model, and implemented the functions into the newCategoryTableViewController. I also fixed the collectionView Cell to span the add button even if there are no category names in the array.~~ 
-----Basically, the save and cancel undwind segues are all connected, but it seems as though the identifiers are not working. I'm pressing the save and cancel buttons and the segues are unwinding; however, there is not indication (via print statements) that the segues are being accessed.
+----Basically, the save and cancel unwind segues are all connected, but it seems as though the identifiers are not working. I'm pressing the save and cancel buttons and the segues are unwinding; however, there is not indication (via print statements) that the segues are being accessed.
 
-Wednesday - Finish deleting categories, finish save feature
+Wednesday - Sending data to firebase cont.
+  ~~Hour 1-5: debug~~
+
+Thursday - Sending data to firebase cont.
+  ~~Hour 1-5: try getting list item into data base
+
+Friday - Sending data to firebase cont.
+  Hour 1: fix error/make sure models are initialized properly
+        - Check each class's initializer
+        - Check the app delegate and NSCoding
+  Hour 2-4: get both category and list items to show up in Firebase
+        - make sure categories is still showing
+        - make sure list items is showing up too
+  Hour 5: User testing
+
+#### Week 4
+* [goals for the week, should be finishing all core features] 
+
+
+Monday - make the category and list item cells populate and add map
+  Hour 1: populate collection View cells
+  Hour 2: populate table view cells
+  Hour 3-5: connect add button to map interface
+
+Tuesday - Finish deleting categories, finish save feature
   Hour 1 + 2 + 3: Fix the delegate issue with saving and figure out how to save to firebase.
   Hour 4 + 5: Finish deleting categories and figure out how to delete from firebase.
 
-Thursday  - Finish checking off feature, start application of the search bar
+Wednesday  - Finish checking off feature, start application of the search bar
   Hour 1 + 2: Checking off feature
   Hour 3: implement search bar
   Hour 4: parse given information
   Hour 5: do something with that information
 
-Friday - Finish the application of the search bar
+Thursday - Finish the application of the search bar
   Hour 1 - 5: finish implementing search bar
 
-
-
-
-#### Week 4
-* [goals for the week, should be finishing all core features] 
-
-Monday - Add Annotations and look at trip advisor API
+Friday - Add Annotations and look at trip advisor API
   Hour 1: Add annotations/pins
   Hour 2-5: work on trip advisor API
-
-Tuesday - 
-  Hour 1 - 5: work on parsing and and implementing trip advisor API
-
-
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
 
-Start UI stuff
+Monday - 
+  Hour 1 - 5: work on parsing and and implementing trip advisor API
 
 #### Week 6
 _submitting to the App Store_
