@@ -173,7 +173,7 @@ Wednesday - Sending data to firebase cont.
   ~~Hour 1-5: debug~~
 
 Thursday - Sending data to firebase cont.
-  ~~Hour 1-5: try getting list item into data base
+  ~~Hour 1-5: try getting list item into data base~~
 
 Friday - Sending data to firebase cont.
   Hour 1: fix error/make sure models are initialized properly
