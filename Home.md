@@ -175,26 +175,26 @@ Wednesday - Sending data to firebase cont.
 Thursday - Sending data to firebase cont.
   ~~Hour 1-5: try getting list item into data base~~
 
-Friday - Sending data to firebase cont.
+~~Friday - Sending data to firebase cont.
   Hour 1: fix error/make sure models are initialized properly
         - Check each class's initializer
         - Check the app delegate and NSCoding
   Hour 2-4: get both category and list items to show up in Firebase
         - make sure categories is still showing
         - make sure list items is showing up too
-  Hour 5: User testing
+  Hour 5: User testing~~
 
 #### Week 4
 * [goals for the week, should be finishing all core features] 
 
 
-Monday - make the category and list item cells populate and add map
+~~Monday - make the category and list item cells populate and add map
   Hour 1: populate collection View cells
   Hour 2: populate table view cells
-  Hour 3-5: connect add button to map interface
+  Hour 3-5: connect add button to map interface~~
 
 Tuesday - Finish deleting categories, finish save feature
-  Hour 1 + 2 + 3: Fix the delegate issue with saving and figure out how to save to firebase.
+  Hour 1 + 2 + 3: Fix the delegate issue with saving and figure out how to save to firebase/adding to the array.
   Hour 4 + 5: Finish deleting categories and figure out how to delete from firebase.
 
 Wednesday  - Finish checking off feature, start application of the search bar
