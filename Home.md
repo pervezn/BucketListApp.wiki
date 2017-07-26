@@ -193,29 +193,46 @@ Thursday - Sending data to firebase cont.
   Hour 2: populate table view cells
   Hour 3-5: connect add button to map interface~~
 
-Tuesday - Finish deleting categories, finish save feature
-  Hour 1 + 2 + 3: Fix the delegate issue with saving and figure out how to save to firebase/adding to the array.
-  Hour 4 + 5: Finish deleting categories and figure out how to delete from firebase.
+~~Tuesday - deleting categories, finish save feature
+  Hour 1 + 2 + 3: Fix the delegate issue with saving and figure out how to save to firebase/adding to the array.~~
+  Hour 4 + 5: Finish deleting categories and figure out how to delete from firebase. //did not finish
 
-Wednesday  - Finish checking off feature, start application of the search bar
-  Hour 1 + 2: Checking off feature
-  Hour 3: implement search bar
-  Hour 4: parse given information
-  Hour 5: do something with that information
+Wednesday - Finish populating tableView cells and collection view cells and delete
+  Hour 1 + 2 - Fix tableView cell population
+  Hour 3 - fix collection View population
+  Hour 4 + 5 - Finish deleting categories and figure out how to delete from firebase.
 
-Thursday - Finish the application of the search bar
+Thursday  - Checking off feature, start application of the search bar
+  Hour 1 + 2 + 3: Checking off feature
+  Hour 4 + 5: refine search bar
+
+Friday - Finish the application of the search bar
   Hour 1 - 5: finish implementing search bar
 
-Friday - Add Annotations and look at trip advisor API
-  Hour 1: Add annotations/pins
-  Hour 2-5: work on trip advisor API
+
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
 
-Monday - 
+Monday - Add Annotations and look at trip advisor API
+  Hour 1: Add annotations/pins
+  Hour 2-5: work on trip advisor API
+
+Tuesday - 
   Hour 1 - 5: work on parsing and and implementing trip advisor API
+
+Wednesday - 
+  Hour 1 - 4: work on the other map tab
+  Hour 5: Work on the third tab (perhaps a settings tab?)
+
+Thursday - 
+  Hour 1 - 5: Work on the look
+    - tab icons!
+
+Friday - 
+  Hour 1 - 3: Work on the Look
+  Final brush ups
 
 #### Week 6
 _submitting to the App Store_
