@@ -197,13 +197,14 @@ Thursday - Sending data to firebase cont.
   Hour 1 + 2 + 3: Fix the delegate issue with saving and figure out how to save to firebase/adding to the array.~~
   Hour 4 + 5: Finish deleting categories and figure out how to delete from firebase. //did not finish
 
-Wednesday - Finish populating tableView cells and collection view cells and delete
+~~Wednesday - Finish populating tableView cells and collection view cells and delete
   Hour 1 + 2 - Fix tableView cell population
-  Hour 3 - fix collection View population
-  Hour 4 + 5 - Finish deleting categories and figure out how to delete from firebase.
+  Hour 3 - fix collection View population~~
+  Hour 4 + 5 - Finish deleting categories and figure out how to delete from firebase. //did not happen
 
-Thursday  - Checking off feature, start application of the search bar
-  Hour 1 + 2 + 3: Checking off feature
+Thursday  - retrieve data for list items. Checking off feature, start application of the search bar
+  Hour 1: retrieve data for list Items
+  Hour 2 + 3: Checking off feature
   Hour 4 + 5: refine search bar
 
 Friday - Finish the application of the search bar
